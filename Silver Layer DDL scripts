@@ -1,4 +1,4 @@
-IF OBJECT_ID ('Silver_crm_cust_info', 'U') IS NOT NULL
+F OBJECT_ID ('Silver_crm_cust_info', 'U') IS NOT NULL
 DROP TABLE Silver_crm_cust_info;
 CREATE TABLE Silver_crm_cust_info(
 	cst_id INT,
@@ -44,7 +44,7 @@ IF OBJECT_ID('Silver_erp_CUST_AZ12', 'U') IS NOT NULL
 DROP TABLE Silver_erp_CUST_AZ12;
 CREATE TABLE Silver_erp_CUST_AZ12(
 	CID NVARCHAR (50),
-	BDATE DATETIME,
+	BDATE DATE,
 	GEN NVARCHAR (20),
 	dwh_create_date DATETIME2 DEFAULT GETDATE()
 )
@@ -67,4 +67,7 @@ CREATE TABLE Silver_erp_PX_CAT_G1V2(
 	dwh_create_date DATETIME2 DEFAULT GETDATE()
 )
 	
+	
+
+
 	
